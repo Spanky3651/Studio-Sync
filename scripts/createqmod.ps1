@@ -23,6 +23,15 @@ if ($LASTEXITCODE -ne 0) {
 }
 $modJson = Get-Content $mod -Raw | ConvertFrom-Json
 
+# qpm leaves these out of mod.json, and the ModsBeforeFriday mod list reads them from there
+$template = Get-Content "./mod.template.json" -Raw | ConvertFrom-Json
+foreach ($field in "website", "funding") {
+    if ($null -ne $template.$field) {
+        $modJson | Add-Member -NotePropertyName $field -NotePropertyValue $template.$field -Force
+    }
+}
+$modJson | ConvertTo-Json -Depth 10 | Set-Content $mod
+
 if ($qmodName -eq "") {
     $qmodName = $modJson.name
 }

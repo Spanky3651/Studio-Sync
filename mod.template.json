@@ -8,6 +8,10 @@
   "packageId": "com.beatgames.beatsaber",
   "packageVersion": "1.40.8_7379",
   "description": "Links your headset to Playlist Studio. Send and edit playlists from your browser; they show up in game on their own, with missing songs downloaded.",
+  "website": "https://spanky3651.github.io/Playlist-Studio/?utm_source=mbf&utm_campaign=bsqmods-listing#studio-sync",
+  "funding": [
+    "https://ko-fi.com/msploit21?utm_source=mbf&utm_medium=support-button"
+  ],
   "dependencies": [],
   "lateModFiles": [
     "${binary}"
