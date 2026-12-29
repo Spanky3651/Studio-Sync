@@ -2,7 +2,7 @@
 
 A Beat Saber Quest mod that links your headset to [Playlist Studio](https://spanky3651.github.io/Playlist-Studio/?utm_source=github&utm_campaign=studio-sync-readme#studio-sync). Playlists you send from Studio land on your headset, and the playlists already on your headset show up in Studio so you can edit them and send them back. Your in-game favorites sync both ways too. No file to load.
 
-Built for Beat Saber **1.40.8** (Scotland2). Needs **PlaylistCore**, **BSML** and **SongCore**, which mod managers install with it.
+Built for Beat Saber **1.40.8** (Scotland2). Needs **PlaylistCore**, **BSML**, **SongCore** and **Paperlog** 4.8.0 or later, which mod managers install with it.
 
 ## Why
 Getting a playlist onto a Quest usually means downloading a `.bplist`, plugging in, and copying it over with SideQuest or ADB. Studio Sync skips all of that. Build a playlist in Playlist Studio, press **Send to Quest**, and it's in your playlist list the next time you're back at the menu, with any songs you don't have downloaded for you.
@@ -32,7 +32,7 @@ New in 0.9.2: your in-game favorites sync both ways between your headset and Pla
 ## Use it
 1. Install `StudioSync-1.40.8.qmod` with your mod manager (MBF, QuestPatcher).
 2. In game, open the **Mods** tab in the panel left of song select, pick **Studio Sync** and press **Link**. A 6-character code appears.
-3. In Playlist Studio, open **Studio Sync** and type the code.
+3. In Playlist Studio ([studio.msploit.com](https://studio.msploit.com) goes there), open **Studio Sync** and type the code.
 4. In Studio, open **Save and send**, pick the **Studio Sync** tab and press **Send to Quest** for the playlist you're building.
 
 The headset syncs when the game starts, each time you return to the main menu (at most every 2 minutes), when you open the tab, or right away with **Sync now**. While songs are downloading, **Sync now** is queued and runs as soon as they finish, and so does any automatic sync that came up in the meantime. Each sync:
@@ -46,6 +46,7 @@ The headset syncs when the game starts, each time you return to the main menu (a
 - with **Also delete songs no other playlist uses** ticked in Studio's delete, deletes those songs too. It checks every playlist on the headset (including ones not shared with Studio), keeps your in-game favorites, and keeps songs BeatSaver no longer has, since those couldn't come back. Restoring the playlist downloads the deleted songs again.
 - puts your playlists in the order you dragged them into in Studio (**My order**). Only the playlists Studio lists move, into the spots they already hold, so playlists you don't share and ones from other mods stay where they are. Dragging them in game still works; Studio's order applies again only after you change it there.
 - runs **Clean up songs** when you press it on the storage card in Studio, the same way as **Clean up...** in game (below). It waits until you're back in the menu and nothing else is running.
+- downloads every missing song when you press **Get missing songs** on the storage card (0.9.0 and later), like **Get missing** in game (below).
 - shares your in-game favorites with Studio (0.9.2 and later) and applies favorite and unfavorite changes from Studio one song at a time, so a heart changed in game and another changed in Studio both stay. Changes go into the game's favorites only while you're in the menu, and the game saves them right away. Switch **Favorites** off under **Sharing...** and Studio can't see or change them.
 
 Song select's playlist list updates as soon as a sync adds, edits, deletes or reorders playlists, and the playlist you have open stays open. If a sync finishes mid-song, the list updates when you're back at song select.
@@ -61,7 +62,7 @@ Studio Sync lives in the **Mods** tab beside song select, next to mods like ReeS
 ## In Playlist Studio
 Studio Sync lives on its own tab in **Save and send** (the headset button in the top bar opens it). It lists every playlist your headset shares under **On Quest**. **Edit** opens one in Your Playlist, and your changes save and send themselves. The panel shows what's still on its way to the headset, **...** on each playlist has **Restore** and **Delete**, **Select** deletes several playlists at once, and **Recently deleted** brings back anything deleted in the last 30 days. Tap a playlist to see its maps without opening it, and drag the grips to set **My order**.
 
-From 0.8.0, a storage card above the list shows the headset's songs, how much space they take, the songs no playlist uses and the free space, with a **Clean up songs** button. The headset works these out in the background at most every 30 minutes, and again after songs download or get deleted. Headsets on an older version don't show the card, and their order and clean up options stay hidden.
+From 0.8.0, a storage card above the list shows the headset's songs, how much space they take, the songs no playlist uses and the free space, with a **Clean up songs** button. The headset works these out in the background at most every 30 minutes, and again after songs download or get deleted. From 0.9.0, when your playlists list songs the headset doesn't have, the card also has a **Get missing songs** button. Headsets on an older version don't show the card, and their order and clean up options stay hidden.
 
 From 0.9.2, **Favorites** is pinned above the headset's playlists with its song count, how many aren't downloaded, and when Studio last backed it up. **Open** lists the songs with a heart on each, and its **...** menu has the rest (see [Favorites sync](#favorites-sync)).
 
