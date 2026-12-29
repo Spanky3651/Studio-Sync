@@ -32,7 +32,7 @@ New in 0.9.2: your in-game favorites sync both ways between your headset and Pla
 ## Use it
 1. Install `StudioSync-1.40.8.qmod` with your mod manager (MBF, QuestPatcher).
 2. In game, open the **Mods** tab in the panel left of song select, pick **Studio Sync** and press **Link**. A 6-character code appears.
-3. In Playlist Studio ([studio.msploit.com](https://studio.msploit.com) goes there), open **Studio Sync** and type the code.
+3. In Playlist Studio ([studio.msploit.com](https://spanky3651.github.io/Playlist-Studio/?utm_source=github&utm_campaign=studio-sync-readme#studio-sync) goes there), open **Studio Sync** and type the code.
 4. In Studio, open **Save and send**, pick the **Studio Sync** tab and press **Send to Quest** for the playlist you're building.
 
 The headset syncs when the game starts, each time you return to the main menu (at most every 2 minutes), when you open the tab, or right away with **Sync now**. While songs are downloading, **Sync now** is queued and runs as soon as they finish, and so does any automatic sync that came up in the meantime. Each sync:
